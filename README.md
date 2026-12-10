@@ -57,44 +57,6 @@ Passionate about solving real-world problems through scalable software, medical 
 
 ---
 
-## 🤖 AI Humanizer
-
-> Detects and rewrites AI-generated academic content while preserving citations, formatting, and academic meaning.
-
-### Highlights
-
-- AI-generated text detection
-- Academic text humanization
-- Citation preservation
-- NLP processing pipeline
-- Large dataset generation
-- LLM-powered rewriting
-
-**Tech Stack**
-
-`Python` `Transformers` `Gemini API` `ModernBERT` `NLP`
-
----
-
-## 🏥 AI-Powered Health Prediction System
-
-> Intelligent healthcare platform for predicting patient health conditions using machine learning.
-
-### Highlights
-
-- Predicts health risks using medical parameters
-- AI-assisted disease prediction
-- Patient management dashboard
-- Secure authentication
-- Medical report generation
-- User-friendly healthcare interface
-
-**Tech Stack**
-
-`Python` `Flask` `SQLite` `Machine Learning` `Gemini AI`
-
----
-
 ## 🎮 SAHASAM — Cloud-Backed Browser Game
 
 > Interactive browser game with cloud-powered player progress and leaderboard.
